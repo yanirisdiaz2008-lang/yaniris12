@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoRent - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #E6E6FA; color: #333; }
+        header { background-color: #820000; color: white; padding: 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5em; }
+        nav { background-color: #ad0d0d; padding: 10px 0; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; }
+        nav ul li { margin: 0 20px; }
+        nav ul li a { color: white; text-decoration: none; padding: 10px 15px; font-size: 16px; }
+        nav ul li a:hover { background-color: #800000; border-radius: 4px; }
+        main { padding: 20px; max-width: 1000px; margin: auto; }
+        .products { margin: 40px 0; }
+        .products h2 { text-align: center; color: #820000; }
+        .products .gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .products .gallery .product { background-color: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); width: 220px; text-align: center; }
+        .products .gallery img { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+        .products .gallery h3 { margin: 10px 0; font-size: 1.2em; color: #820000; }
+        .products .gallery p { margin: 5px 0; font-size: 0.9em; }
+        footer { background-color: #820000; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AutoRent</h1>
+        <p>Tu mejor opción para alquilar vehículos</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Autos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h2>Conduce la libertad con AutoRent</h2>
+            <p>Ofrecemos los mejores autos, precios accesibles y atención de calidad.</p>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQMAAADCCAMAAAB6zFdcAAAAkFBMVEX///+Rlp0lhWiOk5qLkJiTmJ8AfV3m5+mgpKr8/P2IjpbLzdAAd1W7vsP4+/r29vff4ePv8PFIl34oi27T5N7Z2tyYnaOvsrdZoInEx8q208rA1c2mqq++wcXy9/YTgGHi7uoAcUvK39iVv7Buqpfp8u+dxbipzMGytrqFtaWuzcM6kXd+saBpppJVmoOYwbRgAIaCAAAOCUlEQVR4nO2c6XqqMBCGUdlBBGVxBcTiUrW9/7s7MwlLULTgUu158v5oKySRfEwmkwlUEDgcDofD4XA4HA6Hw+FwOBwOh8PhcDgcDofD4XA4HA6Hw+FwOH8YDXEo+Oerr+c3cRRjsgjmqt/TGUTfnwf9iaEMXn19T0VTjEXgQ3fFHtA5A4+Kot6b9w3l1df6BAb2JJBI50lXRegqIPkF1BbyAqIuqgvbevVVPw7F63f0vHOiLqnbheEpg7MeDgaKB4ai6qQwlp0bzisu+LFotjGHzmT31g8mntLA9TneZA6WQHSQJn95WFiKoXZ6tCeivzWUdqatGEGH2oNq/E036XiBRPuvS/OJZ9008Wn2wtehDVHq/zVj0JSJ2sksOZi0vP1nbW0l0tTce9Tl/QLKQu3h3Cd25hP7EUY8QJeCQ8L7G0NCM9QemeX97SOvGI0BhoT/FxyDohK7VfsPMQAWZ+KLnY4oLd5dBRtt1l80mf7aMzBUVKHTf++QQQIJnnijNMNHkTvbN1bBgDH7XO+teXSwva8Kfkc0nv4lnoq2IAbvGTDYYsf/jVWON0dbEOf2L3xXW37FDAg2UUFX3y5s8sBr/1oqSAlIDO2/lwqD3q+ZAcHZggodUe+/z5DQwFWp+d+ApZA0oWKf4HmnRxQmo9jKnTgLEUwP1ySG7bxBMlKbgxmQCUuZS1KeF6uBptFqoNk0CVDnczXYbhfGxADFFNtxBhfyrRAwkNQELrH9eX/ivUwLTXNgwuroZGzaUrXLtN9X0X+AyIbSbLcGdBMMZ1D2FCYJkQpIvg2KYZ7m+QG15iiY9OoHgYr4PvabOgMHTBMOBUGw7QMTilei3AitbQD422ZuuONt576Y5Wlpwqon+fOJ5zxpoh4oXn+uSh3xxKZFlbomsNvB7+8UaIOBY3uTPqbriwuDaGW+sB8dUDpG4PeKrwAbhpGPmWGwUu8NfJKAYjiKtwC7yC8TrLLvPUwHzZtno7uDnQZ/5RCPPhicJ4hfDpjFZKtK1CZEaT55iIdQ5qQ9Ms4G73HTf8RRDBSCjtXt3bsVHrpddfHw1Mjzcbw+1UG/M7VlQxtvulJrAia5aYozsG+1YUfK/f6fxfK2Ell0S4vbXGSg9/+IC7iKsiAB3E2rbltfPP6CXgPIIPZuWW+qwTMu51XYW10EFdp5N6X392aDq2gTMAY9aNOrxX8zEkrIgrNFuuMvbO60B1QQ5/9lz1qgGZLu//EZ/34G/V7vN9N/74ky1yevvobXY0j/ocdvy6D/Xvn51/B314IcDofzDlg7ZPWMXLLdr2dh3JwBew4zOQJk9wlNG/rFTUrxrR7RHEddIPpoXkObTYEGBQ3x/JWG4tUG8WHrGyPI2d62boyJBEDcuIq1lyM5anJxVzTAfcQHrW+2xTZh5zYNvjMNok3jKtYQyo8aFLyuAajwGBH6xRs00m0aYP/H2Kl94yoP06DTe8jO4b0aJGAG8mwHP6PGXvGBGsxvueZT7tUAPeLIcqM2XvFxGjzGEO7UIJSh8wfaq27YsNJtGlSf0cl4yFNfd2qwIUNBEFZoCJ8NK92kgbqlqBKrQm97w0WfcqcGe3SGVjZDDpkTIVANHa0wJyUaWNUi6fT7cDisNjFTi9GgV6S4nD4jAusQHK9PJvl+9a3QQQHGlpo32WKZbMdZw8PbUgOFFGwlgYtDYYUd/OpWvCK51eNK2WkeSGSM2Al1epRJuAkB536XXtUA5nNGBD8/SJ/FolGkLm2LPIhTPuLl0W2E7NmwPnbVwONMc6SwKrThgEMhxr/WOBh2FQ2iEw3k7hmZBu5QZgSKovV1DZTyonM7IO+KsGNEDDJv6UhF/zxNZQZXT1LqvW67yUbDbn2RP1PshFzR4Ac7KDWYyXnnI1pGHlvXNHAYDag/8M5fFO5J9okGPXxgkC0Bk8r9Gnzizc9u2jHzjtc1iGSEdhQw14UEkTxcfW6OXbr6GF7TwC67QueF+jmUPh9ZatCRToSCzt6vAXZUzkbvp8z2+oIG0ezEJ4KbiqkihzgrRlSA+fayBnNGA7R470IYQU4yGpyrpNRVbaVBjB7xmH0I8dLN3J1d0ICusKtzI1l3yuW8GtID7iUNFEYC8kT0gLl8EV+Nrpy9pkGv7+nViIM+rtVCA4yQ5WINjP6RzBHtNEjQfmR2wRXihEu0ZS3VVymVaxbR/QfFATGwHcfeFrVwNJxoUHUcqo1PzarFZ2mBn1vEXRYZucVH0pm8Z801QD9SGBMlljNDqIsT2S6IuCWkFIXyd6eMvBBadUUDfG640gRJR90RI23kfNzSbuOEn5tFYw3Sbvd8uXXMTOqH/IHYr/SgV2ySFZahOxUNRAP67DBjSR/cqcEY+5yUn3fMHW2sAYkaTpfdxKS+rB80yN7cKT5LxfrJzuuJHqtBJpLyOA1IeMxG/Rg0dqO0nQYrZnotkekS7AcNSCzoFGX88pn2otdbVgMxC8NLQ7hXA3L1H2lcQqLfdTsNPrCVRDgBvSLEnz+MBfLsDDO7lW9AlDqxMVLu74NHaWDtz8M+ZG+10gCHfvcs+4LTIwyzH3Np9o8+g9Ugf5ruYRrMasL/buEhmmpA1lrn6djduQa9mvxBD1ZMi5p/p1OiW4wG/UdrcKwJ/7tFhPdwDXrzBWXeYeMD4ycNnCdqEBcxPws5mLbQgEp5psHxXIMyTvSZPvpsmbpXo56pAXrE7tesSkJC/U0bDYhPnJ22vqcLkfr1gsKMENEpfaJqe+doz9OAdOPcn38QZbRaDdaX58bv09ZJyBk2WTN5zNxYe6WtNGiVoq0ExszhKPOKNRp81Gowq4uRZucxEquBVzlchsq1e2+tNBDbbGIeq2mjgtwrWme7LlaxGqzGyqOaWBkj0JNY+VIeKSgza8X8Lzjlm4PtNOhIhjNwmhlDXBflI8RNoFckXo09s67XgDqEr0ojdCkZX9SAXSwHZWBcBAB28RKp7rXUAP1qw3wi2WT8qjnh5l5xV0krZbm2i2vnYs2NhETgk7Uzq4FWXjI6gdI99PyJh/+LrPzccizQcs1yKMPc/59BoscxTbOhW8sgcXShAVlt5aeIH5VLtxjvo8wMLmkgMEtBqZJepO/3Fp90pZEGJ6FmMw3I3a7fbCcmD6MkJbd3T2eOdI3eodAgyxkkruum2eq5G43dvCiRYHVycRUNmNyoLlzJpeE6sYEGin6DBofzvEcOzQfsaBkc6Yfd7qtLQp5iXiADpRvJUUTyRy4VIRp+QNERrUanlEsaBIwGZJeg7v9Pdmh6oYEG7GTbVAPST/kssKGQbOA+FELam26WL5c3OOlnGrj5WoOOp6RbKQrFsu3bSxow8THJpgmef2YK+RsZTTRQqquQJhpgCjnaX9hhJUkRFIiO66yv3Y2QmoUGwirbU5HpSjs+VvZYRrmnMcr3yEVWA485Tns6wFez2H4Ub186xWpLLDXIyTQQbLZ2Iw2OQ2B14WT6hWfxRoa7fbZ9NjqkmCodDvf5dJocSLFhnpGdfezpXpvcHX6Xe215IhVgE51OeVjNN12dSf46M76Azey1lUVzGfvFET+PjQeG6nd6mHjwfb/JG2sWcv0sPR26n6vVap2kxYnLraSk7CqJ2afuNAbhx+OObUy228XJPzo4L1nf6MDBFJTjDG77144cDofD4XA4HA6H0xor/bnM3YQpfI+Fv64Qu6/6513rKL6nupac7eIA7kn25hBZbrQWPupyvELWwmx5qDv7G6zMu171Ckd1L4aMl9XPH2YYj6fCuPYlEpk8C2CNL6U7nk+pQTxNLHxuu/gxm4b5c9yZlaZZESHexFml/RAX8/EmwaQVrQv9McHys9IIaCBAMdDAnZLkVjibkba1eKp1h1jYzVt8AbkG1tGMzMgFk9zAAFkmQhLJcjQVDkvTlE2aV/+UZXmUCBvzI3t+lTyfZiYC1JW7ieAup4LwvXSjqAs1VnJk7mnHPkzLXa6E42gMFWe4uSvL3ZkwXR5lk7SgfcC3j1/lD3INVvIqdLuRkJgbfJ7N1aJhmn7JcZy464gm6V3zI3X3I2sqD+OY7j5o7n4YayvzO0y6Xcs1QYO17EI9N5yZqzTJXhZADUC0Y3QI45EZptE4jb+idCrL6yTtDl349k34Kb/KIWQaWEMcq1NzmmvwaU5TuMg1nsp2r6FoGn6byRTuvHAwybFwD35uhDtSn+YszjQQxnByPIrTcEdTtJkG45FFvuPTTKBtczozcT8UdLKGXyko3uRlwmeQaRCS/QLX3OQafEfmEoYB3Jpx/ojqkR6aTnHbepdrAD0wcSPDlT8rGgxpaSJfrsGefMd6l7Wd4LgADbR0FC3xyG/M0zWszBh/WSO02twOoB8bcgctC2547rDprbfALbAa5HYAdSsafO1paYS1gwTtgDwIIxCDQjsI98ey8O+zkr+nn5+f8Q7MPu3KoSt/COkwclN0UbslaDF2XTfGool5sKA7cdUO9iH8vRbiUQR1j6QuaBALa3CL4BjINJD7A3kHFcwYymFDLtUg2qfCQZ4KcaMXqJ6igYksN9rYpD4bfw9N9P7weSXsYVYwTbprtzPJfLBZoj/IQoAjmLs1hELRTCBt7GFwrU2oeYQP2VbXcRm6y2/hKxrRCWWNDX3DvDAjLSyTEFsYxa+RQMie4MQZejojxphMYwu3EFL4A2Y/QjZQ0+kMt2LI2TyscBON1MUbbmFdF+MFDBdielAghS0XoooYYo6YNjSFhkhRmFsS8u3Jq4YCh8PhcDgcDofD4XA4HA6Hw+FwOBwOh8PhcDgcDofD4XA4HA7nAv8A28gy3yjy7EkAAAAASUVORK5CYII=" alt="AutoRent principal" class="hero-img">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AutoRent. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

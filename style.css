@@ -1,0 +1,273 @@
+/* ==========================
+   style.css - AutoRent / TecnoVision
+   Colores: morados / lilas
+   ========================== */
+
+/* Import icon font (Font Awesome) */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+/* --------- Reset / base --------- */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #E6E6FA 0%, #F3E6FF 100%);
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.5;
+}
+
+/* --------- Header --------- */
+header {
+    background-color: #820000;
+    color: #fff;
+    padding: 28px 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+}
+header h1 { margin: 0; font-size: 2.4rem; letter-spacing: 0.6px; }
+header p { margin: 6px 0 0; opacity: 0.95; }
+
+/* --------- Navigation --------- */
+nav {
+    background-color: #ad0d0d;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 8px 12px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 180ms ease, transform 120ms ease;
+}
+nav a:hover { background-color: #800000; transform: translateY(-2px); }
+nav a.activo, nav a[aria-current="page"] { background-color: #800000; }
+
+/* --------- Main container --------- */
+main {
+    max-width: 1000px;
+    margin: 36px auto;
+    padding: 0 18px;
+}
+
+/* Section titles */
+h2 {
+    text-align: center;
+    color: #ff0000;
+    font-size: 1.9rem;
+    margin: 6px 0 8px;
+}
+p.subtitulo {
+    text-align: center;
+    color: #555;
+    margin-bottom: 24px;
+}
+
+/* --------- Formulario moderno --------- */
+form {
+    background: #fff;
+    padding: 28px 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(130, 0, 0, 0.12);
+    transition: transform 250ms ease;
+}
+form:hover { transform: translateY(-3px); }
+
+.campo { position: relative; margin-bottom: 18px; }
+.campo i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ad0d0d;
+    font-size: 18px;
+    opacity: 0.95;
+    pointer-events: none;
+}
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 12px 12px 12px 42px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+    background: linear-gradient(180deg,#ffffff,#fbfbff);
+}
+.campo input::placeholder, .campo textarea::placeholder { color: #9b9b9b; }
+
+.campo input:focus, .campo textarea:focus {
+    border-color: #ad0d0d;
+    box-shadow: 0 6px 18px rgba(221, 5, 5, 0.12);
+}
+
+/* Textarea specifics */
+.campo textarea { min-height: 120px; resize: vertical; }
+
+/* Botón principal */
+.btn {
+    display: inline-block;
+    width: 100%;
+    border: none;
+    padding: 12px 14px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #ad0d0d 0%, #820000 100%);
+    transition: transform 140ms ease, box-shadow 140ms ease;
+}
+.btn:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(130, 0, 0, 0.18); }
+.btn i { margin-right: 8px; }
+
+/* Mensaje de éxito */
+.mensaje-exito {
+    display: none;
+    text-align: center;
+    color: #2e8b57;
+    font-weight: 700;
+    margin-top: 16px;
+}
+
+/* --------- Productos: galería y tabla --------- */
+/* Gallery cards (used in index/services small cards) */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 12px;
+}
+.card {
+    background: #fff;
+    width: 220px;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    text-align: center;
+}
+.card img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px; margin-bottom: 8px; }
+.card h3 { color: #820000; margin: 8px 0 6px; font-size: 1.05rem; }
+.card p { margin: 0; color: #555; font-size: .95rem; }
+
+/* Tabla de productos (productos.html) */
+.tabla-autos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.tabla-autos thead th {
+    background-color: #820000;
+    color: #fff;
+    padding: 12px 10px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+.tabla-autos tbody td {
+    padding: 12px 10px;
+    text-align: center;
+    border-bottom: 1px solid #f0e6ff;
+    font-size: 0.95rem;
+    color: #333;
+}
+.tabla-autos tbody tr:hover { background-color: #f8f3ff; }
+.tabla-autos .estado-disponible { color: #2e8b57; font-weight: 700; }
+.tabla-autos .estado-agotado { color: #c02b2b; font-weight: 700; }
+
+/* --------- Servicios: lista bonita --------- */
+.servicios-lista {
+    display: flex;
+    justify-content: center;
+    margin-top: 18px;
+}
+.servicios-lista ul {
+    list-style: none;
+    margin: 0;
+    padding: 18px 26px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    width: 100%;
+    max-width: 720px;
+}
+.servicios-lista li {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 10px 6px;
+    border-bottom: 1px dashed #f0e6ff;
+    color: #820000;
+    font-weight: 600;
+    font-size: 1.02rem;
+}
+.servicios-lista li:last-child { border-bottom: none; }
+.servicios-lista li .icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: linear-gradient(180deg,#f8f3ff,#fff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ad0d0d;
+    box-shadow: 0 2px 8px rgba(173, 13, 13, 0.06);
+}
+
+/* --------- Redes sociales y footer --------- */
+.social {
+    margin-top: 26px;
+    text-align: center;
+}
+.social a {
+    margin: 0 8px;
+    text-decoration: none;
+    color: #ad0d0d;
+    font-size: 1.25rem;
+    transition: transform 120ms ease, color 120ms ease;
+}
+.social a:hover { transform: translateY(-4px); color: #800000; }
+
+footer {
+    background-color: #820000;
+    color: #fff;
+    padding: 14px 12px;
+    text-align: center;
+    margin-top: 34px;
+}
+
+/* --------- Utilities --------- */
+.container-center { max-width: 1000px; margin: 0 auto; padding: 0 16px; }
+
+/* --------- Responsiveness --------- */
+@media (max-width: 880px) {
+    header h1 { font-size: 1.9rem; }
+    .card { width: 46%; }
+    .tabla-autos thead th, .tabla-autos tbody td { font-size: 0.85rem; padding: 10px 6px; }
+}
+
+@media (max-width: 600px) {
+    nav ul { gap: 6px; padding: 10px; }
+    nav a { padding: 8px 10px; font-size: 14px; }
+    .card { width: 100%; }
+    form { padding: 20px; border-radius: 12px; }
+    .campo i { left: 10px; }
+    .campo input, .campo textarea { padding-left: 40px; }
+}
